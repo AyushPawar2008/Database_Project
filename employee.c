@@ -8,14 +8,14 @@ struct Employee {
     int id, dept_id, age;
 };
 
-void clearinput() {
+static void clearinput() {
     int c = getchar();
     while (c != '\n' && c != EOF)
         c = getchar();
 }
 
 
-void readline(char str[], int size) {
+static void readline(char str[], int size) {
     if (fgets(str, size, stdin) == NULL) {
         str[0] = '\0';
         return;
@@ -211,7 +211,7 @@ void update_employee(struct Employee emp[], int n) {
     view_employee(emp, n, id);
 }
 
-int main() {
+void employee_menu() {
     struct Employee emp[MAX_EMP];
     int count = 0, id, choice, n;
 
@@ -250,6 +250,4 @@ int main() {
                 printf("Invalid choice. Please try again.\n");
         }
     } while (choice != 0);
-
-    return 0;
 }
