@@ -1,1 +1,1 @@
-# Database_Project
+# college-management-system
