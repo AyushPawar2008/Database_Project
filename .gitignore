@@ -1,0 +1,5 @@
+*.exe
+*.o
+college
+.DS_Store
+*.dll
